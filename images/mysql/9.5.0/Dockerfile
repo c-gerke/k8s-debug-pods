@@ -1,4 +1,4 @@
-FROM mysql:9.7.4-oracle@sha256:b0007ee20ed1ad58819dda860ec0c5959bb649f2bcfaf5f772ba568a7b950afb
+FROM mysql:9.7.4-oracle@sha256:2649e23cc0ddb47550b1d4159662390e43a2326a190ae40365479ef94bded9c0
 
 RUN microdnf install -y \
     procps-ng \
