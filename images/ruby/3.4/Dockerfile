@@ -1,4 +1,4 @@
-FROM ruby:3.4-slim@sha256:99bc83f8c9df265e93b92afda71c3a01af9e826b51208383c48619c1e57ef109
+FROM ruby:4.1-slim@sha256:3f3a5326879d9881702b780805a42d9b2865ba103564f66a60c7eb8adcfeac6a
 
 RUN apt-get update && \
     apt-get install -y --no-install-recommends \
